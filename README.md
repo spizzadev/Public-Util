@@ -1,6 +1,6 @@
 # Public-Util
 
-Persönliche statische Website ([spizza.cc](https://spizza.cc)) plus öffentlich gehostete
+Persönliche statische Website ([spizza.dev](https://spizza.dev)) plus öffentlich gehostete
 Utility-Skripte. Kein Build-Prozess, kein Package-Manager – reines HTML/CSS/JS,
 deployt via GitHub Pages (`.github/workflows/static.yml` bei Push auf `main`).
 
@@ -35,7 +35,7 @@ Abhängig ist nur Pillow (`pip install pillow`).
 
 ## Gehostete Skripte
 
-Plain-Text-Dateien im Repo-Root, erreichbar unter `https://spizza.cc/<dateiname>` –
+Plain-Text-Dateien im Repo-Root, erreichbar unter `https://spizza.dev/<dateiname>` –
 zum Direkt-Pipen in Shells:
 
 | Datei | Typ | Zweck |
@@ -55,7 +55,7 @@ zum Direkt-Pipen in Shells:
 Beispiel:
 
 ```powershell
-irm https://spizza.cc/windows-repair | iex
+irm https://spizza.dev/windows-repair | iex
 ```
 
 ## Benchmark

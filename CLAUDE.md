@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-**Public-Util** ist die persönliche statische Website (spizza.cc) – Portfolio plus
+**Public-Util** ist die persönliche statische Website (spizza.dev) – Portfolio plus
 öffentlich gehostete Utility-Skripte. Kein Build-Prozess, kein Package-Manager –
 reines HTML/CSS/JS, deployed via GitHub Pages (`.github/workflows/static.yml`, Push auf `main`).
 
@@ -43,7 +43,7 @@ nachziehen und PNGs neu generieren; beides committen.
 
 ### Hosted Utility Scripts
 
-Plain-Text-Skripte im Repo-Root, direkt unter `spizza.cc/<filename>` abrufbar zum
+Plain-Text-Skripte im Repo-Root, direkt unter `spizza.dev/<filename>` abrufbar zum
 Pipen in Shells. Jedes Skript ist unabhängig vom Rest des Repos:
 
 | File | Type | Purpose |
@@ -66,8 +66,10 @@ Pipen in Shells. Jedes Skript ist unabhängig vom Rest des Repos:
   „Enforce HTTPS“ separat prüfen, wenn geändert).
 - Deployment: Push auf `main` reicht; Pages-Workflow baut das komplette Repo als Artefakt.
 
-## Hosting-Migration (geplant)
+## Hosting (Ist-Stand 2026-12-04)
 
-Das Repo zieht bald von GitHub nach OneDev (`git.spizza.cc`), die Seite wird selbst
-gehostet und verschwindet von GitHub Pages. Dann entfällt `.github/workflows/static.yml`;
-Deployment-Weg wird dort neu festgelegt.
+Die Seite läuft auf **GitHub Pages** unter der Apex-Domain **spizza.dev**
+(Repo-Einstellung `cname=spizza.dev`, DNS bei Cloudflare/Terraform: 4×A + 4×AAAA
+auf die GitHub-Pages-IPs, `www` als CNAME auf `spizzadev.github.io`, alles DNS-only).
+Deployment bleibt `.github/workflows/static.yml` (actions/deploy-pages). Die frühere
+Planung „Wegzug von GitHub zu OneDev/selbst gehostet“ ist verworfen.
